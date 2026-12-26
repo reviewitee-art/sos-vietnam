@@ -1,0 +1,12 @@
+/* PROJECT */
+Name: Sổ Tay Số Nóng
+Type: Ứng dụng web cộng đồng phi lợi nhuận (PWA)
+Site: https://reviewitee-art.github.io/sos-vietnam/
+Location: Việt Nam
+Language: Tiếng Việt (vi-VN)
+
+/* STANDARDS & TECH */
+Stack: HTML5, CSS3, Vanilla JavaScript (ES2020), Service Worker (Offline-first PWA)
+Data: 34 tỉnh/TP · 3.321 xã, phường, đặc khu (cập nhật mô hình 2 cấp 12/2026)
+Privacy: Không tài khoản, không theo dõi, lưu cục bộ trên trình duyệt người dùng
+License: MIT

@@ -1,0 +1,51 @@
+name: Đóng góp / Báo số điện thoại khẩn cấp sai
+description: Gửi số trực ban mới đã xác minh hoặc báo số cũ không còn hoạt động
+title: "[Cập nhật số] "
+labels: ["data-update"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Cảm ơn bạn đã hỗ trợ rà soát dữ liệu cho **Sổ Tay Số Nóng**.
+        Vui lòng đính kèm **link nguồn chính thống** (`.gov.vn`, cổng `1022`, Zalo OA hoặc ảnh chụp bảng niêm yết trụ sở) để nhóm quản trị kiểm chứng trước khi cập nhật.
+
+  - type: dropdown
+    id: action
+    attributes:
+      label: Loại yêu cầu
+      options:
+        - Bổ sung số mới đã xác minh
+        - Báo số sai hoặc đã ngừng hoạt động
+        - Cập nhật tên xã cũ trước sáp nhập
+    validations:
+      required: true
+
+  - type: input
+    id: locality
+    attributes:
+      label: Địa bàn (Tỉnh/TP và Xã/Phường/Đặc khu)
+      placeholder: "VD: Xã Thăng An (mã 20794), TP. Đà Nẵng"
+    validations:
+      required: true
+
+  - type: input
+    id: phone
+    attributes:
+      label: Số điện thoại đúng (hoặc số đang bị sai)
+      placeholder: "VD: 02353.888.889"
+    validations:
+      required: true
+
+  - type: input
+    id: source
+    attributes:
+      label: Nguồn xác minh chính thống
+      placeholder: "https://congan....gov.vn/..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Ghi chú chi tiết (hoặc bản vá JSON nếu có)
+      placeholder: "Địa chỉ trụ sở, giờ trực, hoặc thông tin bổ sung..."

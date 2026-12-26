@@ -1,0 +1,25 @@
+# Sổ Tay Số Nóng
+
+> Ứng dụng web cộng đồng hoàn toàn phi lợi nhuận (PWA ngoại tuyến) tổng hợp và tra cứu nhanh các đường dây nóng 112, 113, 114, 115, 111 cùng danh bạ trực ban chính thống theo mô hình hành chính 2 cấp mới của Việt Nam (34 tỉnh/thành phố, 3.321 xã, phường, đặc khu).
+
+Sổ Tay Số Nóng là công cụ tham khảo độc lập, không trực thuộc cơ quan nhà nước. Mọi số điện thoại chính thức đều được tổng hợp từ các cổng `.gov.vn`, hệ thống Tổng đài `1022` địa phương hoặc nguồn báo chí chính thống, kèm nguồn công bố và ngày kiểm chứng rõ ràng. Ứng dụng hỗ trợ tìm kiếm không dấu cả tên 63 tỉnh cũ trước sáp nhập 2025–2026, định vị tọa độ GPS 2 pha có dự phòng ngoại tuyến 34 tỉnh, lưu 3 số người thân khẩn cấp (ICE) cục bộ trên máy và gửi SMS/Zalo kèm tọa độ GPS.
+
+## Đầu số khẩn cấp toàn quốc (24/7, không cần mã vùng & không cần Internet)
+- **112**: Tổng đài Quốc gia về tìm kiếm cứu nạn, phòng chống thiên tai và sự cố (liên thông 113, 114, 115 theo Nghị định 200/2025/NĐ-CP).
+- **113**: Cảnh sát phản ứng nhanh — khẩn cấp về an ninh trật tự, tai nạn nghiêm trọng, vi phạm pháp luật.
+- **114**: Cảnh sát Phòng cháy chữa cháy và Cứu nạn, cứu hộ (PCCC & CNCH).
+- **115**: Cấp cứu y tế ngoại viện.
+- **111**: Tổng đài Quốc gia Bảo vệ Trẻ em (miễn phí 24/7).
+
+## Các trang chính
+- [Trang tra cứu chính — Sổ Tay Số Nóng](https://reviewitee-art.github.io/sos-vietnam/): Tra cứu nhanh đầu số toàn quốc, tìm kiếm không dấu 34 tỉnh/TP và 3.321 xã/phường/đặc khu, định vị GPS và gửi tin nhắn khẩn cấp kèm tọa độ.
+- [Giới thiệu dự án](https://reviewitee-art.github.io/sos-vietnam/about.html): Mục tiêu cộng đồng phi lợi nhuận, quy chuẩn xác minh nguồn dữ liệu `.gov.vn` và cam kết quyền riêng tư (không tài khoản, không thu thập dữ liệu cá nhân).
+- [Miễn trừ trách nhiệm](https://reviewitee-art.github.io/sos-vietnam/disclaimer.html): Tuyên bố phi cơ quan nhà nước, ưu tiên 112/113/114/115, giới hạn dữ liệu và cảnh giác lừa đảo giả mạo đầu số.
+
+## Tệp dữ liệu công khai (JSON)
+- [Đầu số khẩn cấp quốc gia](https://reviewitee-art.github.io/sos-vietnam/data/national.json): Danh sách 5 đầu số quốc gia kèm mô tả phạm vi tiếp nhận.
+- [Danh bạ cấp tỉnh / thành phố (34/34)](https://reviewitee-art.github.io/sos-vietnam/data/contacts-provinces.json): 55 số trực ban/PCCC/CSGT xác minh và 45 liên kết cổng danh bạ `.gov.vn` phủ đủ 34 tỉnh/TP cùng danh sách 29 tỉnh cũ trước sáp nhập.
+- [Chỉ mục dữ liệu cấp xã theo tỉnh](https://reviewitee-art.github.io/sos-vietnam/data/wards/index.json): Danh mục các tệp danh bạ trực ban Công an cấp xã tách theo từng tỉnh (chỉ lưu số trực ban cơ quan, không lưu họ tên/số di động cá nhân; đã nạp 505 xã/phường trên 10 tỉnh/TP gồm Thanh Hóa 166/166, Vĩnh Long 124/124, Bắc Ninh 99/99, Đà Nẵng 93/94, Cần Thơ, Hải Phòng, Huế, Nghệ An, Tuyên Quang và Phú Thọ).
+
+## Phản hồi & cập nhật dữ liệu
+- [Báo số sai hoặc đóng góp số trực ban xác minh](https://github.com/reviewitee-art/sos-vietnam/issues): Gửi phản ánh kèm liên kết nguồn `.gov.vn` chính thống.
